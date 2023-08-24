@@ -23,7 +23,7 @@ Welcome to the ubuntu-jvm wiki!
 `openjdk version "11.0.20" 2023-07-18`<br>
 `OpenJDK Runtime Environment (build 11.0.20+8-post-Ubuntu-1ubuntu122.04)`<br>
 `OpenJDK 64-Bit Server VM (build 11.0.20+8-post-Ubuntu-1ubuntu122.04, mixed mode, sharing)`<br>
-v
+
 
 
 
